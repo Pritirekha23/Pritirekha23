@@ -56,7 +56,7 @@ I work at the intersection of **Artificial Intelligence and Software Development
   <img src="https://skillicons.dev/icons?i=c,java,python,html,css,js,react,nextjs,redux,materialui,tailwind,bootstrap,shadcn,django,fastapi,mysql,mongodb,git,github,docker,gcp,vscode,postman" />
 </p> -->
 
----
+
 
 
 <!-- <p align="center">
