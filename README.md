@@ -58,7 +58,7 @@ I work at the intersection of **Artificial Intelligence and Software Development
 
 ---
 
-## 📊 GitHub Stats:
+
 <!-- <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Pritirekha23&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
 </p> -->
@@ -72,7 +72,7 @@ I work at the intersection of **Artificial Intelligence and Software Development
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pritirekha23&layout=compact&theme=radical" alt="Top Languages" />
 </p> -->
 
----
+
 
 <!-- <p align="center">
 
