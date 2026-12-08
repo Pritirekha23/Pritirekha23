@@ -83,7 +83,6 @@ I work at the intersection of **Artificial Intelligence and Software Development
 
 
 
-[![](https://visitcount.itsvg.in/api?id=Pritirekha23&icon=0&color=6)](https://visitcount.itsvg.in)
 
 ## ♡ The Honest Version
 
