@@ -63,14 +63,14 @@ I work at the intersection of **Artificial Intelligence and Software Development
   <img src="https://github-profile-trophy.vercel.app/?username=Pritirekha23&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
 </p> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Pritirekha23&show_icons=true&theme=radical" alt="GitHub Stats" />
   <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=pritirekha23&theme=radical" alt="GitHub Streak" /> -->
-</p>
+<!-- </p> --> -->
  
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pritirekha23&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+</p> -->
 
 ---
 
